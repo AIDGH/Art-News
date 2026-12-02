@@ -43,8 +43,9 @@ export function SiteFooter({ description }: { description: string }) {
           </Link>
         </nav>
       </div>
-      <div className="container footer-bottom">
+      <div className="container footer-bottom !flex !flex-row !flex-wrap !items-center !justify-between !gap-x-4 !gap-y-1">
         <span>© ۱۴۰۵ سینما نمایش</span>
+        <span dir="ltr">Built by A4 &amp; AID</span>
       </div>
     </footer>
   );
