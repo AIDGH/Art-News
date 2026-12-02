@@ -10,7 +10,6 @@ export default function EnglishPage() {
   return (
     <main className="simple-page simple-page-english container-narrow" dir="ltr">
       <span>English edition</span>
-      <h1>Cinema Theatre</h1>
     </main>
   );
 }
