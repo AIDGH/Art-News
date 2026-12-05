@@ -3,7 +3,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { fetchSiteSettings } from "@/lib/api";
 import { SITE_URL } from "@/lib/site-url";
-import { HOME_DESCRIPTION, HOME_TITLE } from "@/lib/site-metadata";
+import { BRAND_SHARE_IMAGE, HOME_DESCRIPTION, HOME_TITLE } from "@/lib/site-metadata";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -20,13 +20,13 @@ export const metadata: Metadata = {
     siteName: "سینما نمایش",
     title: HOME_TITLE,
     description: "از فیلم و سریال و تئاتر می‌گوییم.",
-    images: [{ url: "/logo-cinema-namayesh.png", alt: "سینما نمایش" }],
+    images: [BRAND_SHARE_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: HOME_TITLE,
     description: "از فیلم و سریال و تئاتر می‌گوییم.",
-    images: ["/logo-cinema-namayesh.png"],
+    images: [BRAND_SHARE_IMAGE],
   },
 };
 

@@ -6,6 +6,7 @@ import { AdvertisementPlaceholder } from "@/components/promotion-blocks";
 import { fetchArticles, fetchCategoryBySlug, fetchMediaPosts } from "@/lib/api";
 import { MediaGallery } from "@/components/media-gallery";
 import type { Article } from "@/lib/news";
+import { BRAND_SHARE_IMAGE } from "@/lib/site-metadata";
 
 type CategoryPageProps = {
   params: Promise<{ slug: string }>;
@@ -67,13 +68,13 @@ export async function generateMetadata({
       title,
       description,
       url,
-      images: [{ url: "/logo-cinema-namayesh.png", alt: "سینما نمایش" }],
+      images: [BRAND_SHARE_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: ["/logo-cinema-namayesh.png"],
+      images: [BRAND_SHARE_IMAGE],
     },
   };
 }

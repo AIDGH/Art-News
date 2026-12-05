@@ -1447,7 +1447,7 @@ img {
   display: block;
   width: 118px;
   height: 82px;
-  background: url("/logo-cinema-namayesh.png") center / 165% auto no-repeat;
+  background: url("/logo-ecran-cinema.png") center / contain no-repeat;
   mix-blend-mode: multiply;
 }
 

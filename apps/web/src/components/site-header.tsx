@@ -14,8 +14,7 @@ function BrandMark() {
       aria-label="سینما نمایش، صفحه نخست"
     >
       <span
-        className="block h-16 w-24 bg-[url('/logo-cinema-namayesh.png')] bg-center bg-[length:165%_auto] bg-no-repeat mix-blend-multiply md:h-20 md:w-28"
-        style={{ backgroundPosition: "center 42%" }}
+        className="block h-16 w-24 bg-[url('/logo-ecran-cinema.png')] bg-contain bg-center bg-no-repeat mix-blend-multiply md:h-20 md:w-28"
         aria-hidden="true"
       />
     </Link>

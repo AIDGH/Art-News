@@ -39,7 +39,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
       <header className="admin-topbar">
         <div className="admin-topbar-inner">
           <Link className="admin-brand" href="/admin">
-            <Image src="/logo-cinema-namayesh.png" alt="سینما نمایش" width={92} height={54} priority />
+            <Image src="/logo-ecran-cinema.png" alt="سینما نمایش" width={82} height={57} preload />
             <span>پنل سینما نمایش</span>
           </Link>
           <nav aria-label="ناوبری پنل">

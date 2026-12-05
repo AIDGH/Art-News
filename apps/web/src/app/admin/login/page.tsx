@@ -35,7 +35,7 @@ export default function AdminLoginPage() {
   return (
     <main className="admin-login-page">
       <form className="admin-login-card" onSubmit={submit}>
-        <Image src="/logo-cinema-namayesh.png" alt="سینما نمایش" width={130} height={76} priority />
+        <Image src="/logo-ecran-cinema.png" alt="سینما نمایش" width={130} height={90} preload />
         <span>سینما نمایش</span>
         <h1>ورود به پنل مدیریت</h1>
         <p>برای ثبت، ویرایش و انتشار خبر وارد حساب سینما نمایش شوید.</p>

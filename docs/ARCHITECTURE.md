@@ -227,7 +227,7 @@ AdvertisementsModule
 - کارت Open Graph برندشده در `apps/web/public/og.png` نگهداری می‌شود؛ صفحه
   هر خبر از تصویر اصلی خودش برای preview استفاده می‌کند.
 - لوگوی رسمی هدر یک PNG محلی در
-  `apps/web/public/logo-cinema-namayesh.png` است و از CSS نمایش داده می‌شود.
+  `apps/web/public/logo-ecran-cinema.png` است و از CSS نمایش داده می‌شود.
 - دو تصویر خبری ارائه‌شده برای نمونه به‌ترتیب در
   `shootinga-cast-return.jpg` و `bot-leila-hatami-first-look.jpg` نگهداری
   می‌شوند؛ credit نهایی آن‌ها هنوز باید توسط سینما نمایش تکمیل شود.
